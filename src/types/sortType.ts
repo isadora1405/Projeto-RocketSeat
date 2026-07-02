@@ -1,0 +1,1 @@
+export type SortType = 'Mais recente' | 'Mais antigo' | 'Maior valor' | 'Menor valor';

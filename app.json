@@ -2,6 +2,10 @@
   "expo": {
     "name": "orcamento",
     "slug": "orcamento",
-    "version": "1.0.0"
+    "version": "1.0.0",
+    "plugins": [
+      "expo-font",
+      "expo-splash-screen"
+    ]
   }
 }
